@@ -13,13 +13,13 @@
 
 | | |
 | :-- | :-- |
-| **[CaseForge Automation](https://github.com/case-forge/caseforge-automation)** | Casework software for family law firms: a client and matter CRM, court forms, documents, hearing bundles and billing. It runs on the firm's own server. |
-| **[BundleTool](https://github.com/case-forge/bundletool)** | Makes court-ready PDF bundles in the browser, with an index, bookmarks and page numbers. Nothing is uploaded. A fork of [BunTool](https://buntool.co.uk) by Tris Sherliker. [Open it](https://caseforge.uk/bundletool/) |
+| **[CaseForge Automation](https://github.com/case-forge/caseforge-automation)** | Casework software for family law firms. It keeps client and matter records, fills in court forms, drafts documents, builds hearing bundles and tracks billing, all on the firm's own server. |
+| **[BundleTool](https://github.com/case-forge/bundletool)** | Turns your documents into one court-ready PDF, with an index, page numbers and bookmarks. Your files stay on your device. [Open it](https://caseforge.uk/bundletool/) |
 | **[Chambers Finder](https://github.com/case-forge/chambers-finder)** | Finds barristers' chambers near any family court in England and Wales. [Open it](https://caseforge.uk/chambers-finder/) |
-| **[Envelope Guide](https://github.com/case-forge/envelope-guide)** | Places a letter's address so that it shows through a window envelope. [Open it](https://caseforge.uk/envelope-guide/) |
-| **[Cache TTL Tracker](https://github.com/case-forge/cache-ttl-tracker)** | A Claude Code plugin that shows whether the prompt cache is warm or cold before the next message. |
+| **[Envelope Guide](https://github.com/case-forge/envelope-guide)** | Lines up a letter's address with the window in your envelope. [Open it](https://caseforge.uk/envelope-guide/) |
+| **[Cache TTL Tracker](https://github.com/case-forge/cache-ttl-tracker)** | Shows Claude Code users whether their prompt cache is still warm. A skill that explains cache costs is in the Claude plugin directory as `cache-ttl-tracker`. |
 
 <p align="center">
-  <a href="https://caseforge.uk/">caseforge.uk</a> ·
+  <a href="https://caseforge.uk/">caseforge.uk</a> |
   <a href="mailto:hello@caseforge.uk">hello@caseforge.uk</a>
 </p>
