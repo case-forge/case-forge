@@ -21,5 +21,5 @@
 
 <p align="center">
   <a href="https://caseforge.uk/">caseforge.uk</a> |
-  <a href="mailto:hello@caseforge.uk">hello@caseforge.uk</a>
+  <a href="https://caseforge.uk/contact/">Contact</a>
 </p>
