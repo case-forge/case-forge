@@ -32,6 +32,10 @@
     <td><b><a href="https://github.com/case-forge/cache-ttl-tracker">Cache TTL Tracker</a></b></td>
     <td>Shows Claude Code users whether their prompt cache is still warm. Install the full plugin from GitHub. The Claude directory has a smaller version, a skill that explains cache costs. <a href="https://claude.ai/customize/plugins/id/5869ae8b-3533-4e74-bb94-65d1450081fd%40anthropic-plugin-directory?via=directory">Open it</a></td>
   </tr>
+  <tr>
+    <td><b><a href="https://github.com/case-forge/session-reapers">Session Reapers</a></b></td>
+    <td>Closes the terminal sessions you left open on your other devices. For Linux machines you reach over SSH or mosh.</td>
+  </tr>
 </table>
 
 <p align="center">
